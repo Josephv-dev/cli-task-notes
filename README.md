@@ -1,1 +1,1 @@
-# cli-task-notes
+Overview, Project Structure, Configuration and Quick Start 
